@@ -1,0 +1,10 @@
+# 憑證與個人資料，不要上傳
+credentials.json
+token.json
+*.db
+*.ics
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
